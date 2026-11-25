@@ -1,0 +1,24 @@
+---
+layout: post
+title:  "🎬 JUG Milano 2026: Flights, Failures and Forks"
+date:   2026-11-25 08:57:37
+comments: true
+categories: programming java concurrency functional-programming
+tags:
+    - java
+    - concurrency
+    - fp
+summary: "I had the pleasure of giving a talk at the JUG Milano about Structured Concurrency and Algebraic Data Types in Java. Please note that the talk is in Italian 🇮🇹"
+social-share: true
+social-title: "JUG Milano 2026: Flights, Failures and Forks"
+social-tags: "Java, Concurrency, Functional Programming, ADTs"
+math: false
+---
+
+Last week, the JUG Milano gave me the opportunity to give a talk with the title "Flights, Failures and Forks: Structured Concurrency and Algebraic Data Types in Java". We used a flight search example to show how Structured Concurrency and Algebraic Data Types work together in modern Java.
+
+⚠️ Please note that the talk is in Italian 🇮🇹.
+
+You can find the video recording 📹 [here](https://www.youtube.com/watch?v=X-H2XmxODv4&t=543s). If you prefer to read about these topics in English, I wrote about [Structured Concurrency in JDK 25]({% post_url 2025-08-05-project-loom-jdk-25 %}) and about [ADTs in Java]({% post_url 2026-07-23-algebraic-data-types-in-java %}).
+
+[![Watch the video](https://img.youtube.com/vi/X-H2XmxODv4/maxresdefault.jpg)](https://www.youtube.com/watch?v=X-H2XmxODv4&t=543s)
