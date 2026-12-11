@@ -242,6 +242,76 @@
     text-align: center;
 }
 
+/**
+ * Buy me a coffee
+ */
+.support-section {
+    margin-bottom: $spacing-unit;
+
+    p {
+        margin-bottom: 12px;
+    }
+
+    &__title {
+        font-size: 18px;
+        font-weight: 600;
+        color: var(--text-primary);
+    }
+
+    .bmc-btn {
+        text-decoration: none !important;
+    }
+}
+
+// Official button, scaled down to the height of the theme toggle (32px)
+.site-nav .nav-support {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    line-height: 0;
+
+    .bmc-btn-container {
+        display: flex;
+    }
+
+    .bmc-btn {
+        min-width: 0;
+        height: 32px;
+        padding: 0 10px;
+        border-radius: 8px;
+        font-size: 18px;
+        line-height: 18px;
+
+        svg {
+            height: 18px !important;
+        }
+    }
+
+    .bmc-btn-text {
+        width: auto;
+        margin-left: 5px;
+    }
+
+    @include media-query($on-palm) {
+        justify-content: flex-end;
+        margin-left: 0;
+        padding: 8px 10px;
+    }
+}
+
+// Center the links and the button on the same axis as the search and theme buttons
+@media screen and (min-width: $on-palm + 1px) {
+    // The flex row no longer takes its height from the 56px line height
+    .site-nav {
+        min-height: 56px;
+    }
+
+    .site-nav .trigger {
+        display: flex;
+        align-items: center;
+    }
+}
+
 .cta-button {
     display: inline-flex;
     align-items: center;

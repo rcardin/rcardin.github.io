@@ -20,6 +20,11 @@
           <a class="page-link" href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>
           {% endif %}
         {% endfor %}
+        {% if site.buymeacoffee_username %}
+        <span class="nav-support">
+          <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="{{ site.buymeacoffee_username }}" data-color="#FFDD00" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
+        </span>
+        {% endif %}
       </div>
 
       <button class="search-trigger" onclick="openSearch()" aria-label="Search">
