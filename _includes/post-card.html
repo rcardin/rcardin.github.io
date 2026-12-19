@@ -43,6 +43,9 @@
     {% if is_talk %}
       <span class="badge badge--talk"><i class="fas fa-video"></i> Talk</span>
     {% endif %}
+    {% if post.github-repo %}
+      <a class="badge badge--github" href="{{ post.github-repo }}" title="GitHub Repository" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub <i class="fas fa-external-link-alt"></i></a>
+    {% endif %}
   </div>
 
   <h2 class="post-card__title">

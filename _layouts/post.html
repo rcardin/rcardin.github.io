@@ -81,6 +81,9 @@ layout: default
         {% endif %}
       </div>
     {% else %}
+      {% if page.github-repo %}
+        {% include github-repo.html url=page.github-repo title=page.github-repo-title %}
+      {% endif %}
       {{ content }}
     {% endif %}
   </article>
